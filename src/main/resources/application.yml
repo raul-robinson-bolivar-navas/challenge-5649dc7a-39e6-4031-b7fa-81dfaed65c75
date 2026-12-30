@@ -3,8 +3,8 @@ spring:
     name: reto
   data:
     mongodb:
-      uri: ${MONGO_URI:mongodb://localhost:27017/reto}
-      database: ${MONGO_DATABASE:reto}
+      uri: ${MONGO_URI:mongodb://localhost:27017}
+      database: ${MONGO_DATABASE:productdb}
       auto-index-creation: true
       uuid-representation: standard
   validation:

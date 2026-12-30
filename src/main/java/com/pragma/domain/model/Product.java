@@ -1,4 +1,4 @@
-package domain.model;
+package com.pragma.domain.model;
 
 import lombok.AllArgsConstructor;
 import lombok.Data;

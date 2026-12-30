@@ -1,5 +1,5 @@
 // TODO(reto): archivo stubbeado; implementa los cuerpos.
-package infrastructure.config;
+package com.pragma.infrastructure.config;
 
 import com.mongodb.ReadConcern;
 import com.mongodb.WriteConcern;

@@ -1,7 +1,9 @@
-package infrastructure.config;
+package com.pragma.infrastructure.config;
 
 import com.mongodb.client.MongoClient;
+import com.mongodb.client.MongoCollection;
 import com.mongodb.client.MongoDatabase;
+import com.pragma.domain.model.Product;
 import org.springframework.context.annotation.Bean;
 import org.springframework.context.annotation.Configuration;
 import org.springframework.data.mongodb.core.MongoTemplate;
@@ -45,5 +47,10 @@ public class MongoConfig {
     @Bean
     public MongoTemplate mongoTemplate(MongoClient mongoClient) {
         return new MongoTemplate(mongoClient, System.getenv().getOrDefault("MONGO_DATABASE_NAME", "productdb"));
+    }
+
+    @Bean
+    public MongoCollection<Product> productCollection(MongoDatabase mongoDatabase) {
+        return mongoDatabase.getCollection("products", Product.class);
     }
 }

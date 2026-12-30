@@ -1,6 +1,6 @@
-package domain.port;
+package com.pragma.domain.port;
 
-import domain.model.Product;
+import com.pragma.domain.model.Product;
 import org.springframework.data.domain.Page;
 import org.springframework.data.domain.Pageable;
 

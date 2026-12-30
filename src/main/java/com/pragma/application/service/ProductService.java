@@ -1,15 +1,11 @@
 // TODO(reto): archivo stubbeado; implementa los cuerpos.
-package application.service;
+package com.pragma.application.service;
 
-import domain.model.Product;
-import domain.model.ProductRequest;
-import domain.port.ProductRepositoryPort;
-import jakarta.validation.ConstraintViolation;
+import com.pragma.domain.model.Product;
+import com.pragma.domain.model.ProductRequest;
+import com.pragma.domain.port.ProductRepositoryPort;
 import jakarta.validation.Validator;
 import org.springframework.stereotype.Service;
-
-import java.util.Optional;
-import java.util.Set;
 
 @Service
 public class ProductService {

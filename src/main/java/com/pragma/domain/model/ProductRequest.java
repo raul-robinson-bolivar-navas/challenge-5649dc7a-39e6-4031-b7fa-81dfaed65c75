@@ -1,4 +1,4 @@
-package domain.model;
+package com.pragma.domain.model;
 
 import jakarta.validation.constraints.*;
 import lombok.AllArgsConstructor;

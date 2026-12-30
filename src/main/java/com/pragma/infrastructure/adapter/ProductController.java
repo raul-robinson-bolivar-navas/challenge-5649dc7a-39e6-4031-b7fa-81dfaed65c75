@@ -1,14 +1,12 @@
-package infrastructure.adapter;
+package com.pragma.infrastructure.adapter;
 
-import application.service.ProductService;
-import domain.model.Product;
-import domain.model.ProductRequest;
+import com.pragma.application.service.ProductService;
+import com.pragma.domain.model.Product;
+import com.pragma.domain.model.ProductRequest;
 import jakarta.validation.Valid;
 import org.springframework.http.HttpStatus;
 import org.springframework.http.ResponseEntity;
 import org.springframework.web.bind.annotation.*;
-
-import java.util.List;
 
 @RestController
 @RequestMapping("/api/products")
