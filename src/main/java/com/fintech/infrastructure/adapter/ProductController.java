@@ -1,8 +1,8 @@
-package com.pragma.infrastructure.adapter;
+package com.fintech.infrastructure.adapter;
 
-import com.pragma.application.service.ProductService;
-import com.pragma.domain.model.Product;
-import com.pragma.domain.model.ProductRequest;
+import com.fintech.application.service.ProductService;
+import com.fintech.domain.model.Product;
+import com.fintech.domain.model.ProductRequest;
 import jakarta.validation.Valid;
 import org.springframework.http.HttpStatus;
 import org.springframework.http.ResponseEntity;

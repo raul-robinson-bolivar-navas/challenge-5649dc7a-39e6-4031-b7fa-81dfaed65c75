@@ -1,4 +1,4 @@
-package com.pragma.infrastructure.config;
+package com.fintech.infrastructure.config;
 
 import com.mongodb.MongoClientSettings;
 import com.mongodb.client.MongoClient;

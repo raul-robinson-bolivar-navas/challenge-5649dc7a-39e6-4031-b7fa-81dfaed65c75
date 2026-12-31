@@ -1,9 +1,9 @@
 // TODO(reto): archivo stubbeado; implementa los cuerpos.
-package com.pragma.application.service;
+package com.fintech.application.service;
 
-import com.pragma.domain.model.Product;
-import com.pragma.domain.model.ProductRequest;
-import com.pragma.domain.port.ProductRepositoryPort;
+import com.fintech.domain.model.Product;
+import com.fintech.domain.model.ProductRequest;
+import com.fintech.domain.port.ProductRepositoryPort;
 import jakarta.validation.Validator;
 import org.springframework.stereotype.Service;
 

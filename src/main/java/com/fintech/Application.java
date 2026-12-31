@@ -1,4 +1,4 @@
-package com.pragma;
+package com.fintech;
 
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;
@@ -6,10 +6,10 @@ import org.springframework.context.annotation.ComponentScan;
 
 @SpringBootApplication
 @ComponentScan(basePackages = {
-    "com.pragma",
-    "com.pragma.domain",
-    "com.pragma.application",
-    "com.pragma.infrastructure"
+        "com.fintech",
+        "com.fintech.domain",
+        "com.fintech.application",
+        "com.fintech.infrastructure"
 })
 public class Application {
 

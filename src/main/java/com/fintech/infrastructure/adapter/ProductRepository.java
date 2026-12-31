@@ -1,12 +1,12 @@
 // TODO(reto): archivo stubbeado; implementa los cuerpos.
-package com.pragma.infrastructure.adapter;
+package com.fintech.infrastructure.adapter;
 
 import com.mongodb.WriteConcern;
 import com.mongodb.ReadConcern;
 import com.mongodb.client.MongoCollection;
-import com.pragma.domain.model.Product;
-import com.pragma.domain.port.ProductRepositoryPort;
-import com.pragma.infrastructure.config.ConsistencyConfigurator;
+import com.fintech.domain.model.Product;
+import com.fintech.domain.port.ProductRepositoryPort;
+import com.fintech.infrastructure.config.ConsistencyConfigurator;
 import org.bson.Document;
 import org.springframework.data.domain.Page;
 import org.springframework.data.domain.Pageable;

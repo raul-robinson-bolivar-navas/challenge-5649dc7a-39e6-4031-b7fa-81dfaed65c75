@@ -1,9 +1,9 @@
-package com.pragma.infrastructure.config;
+package com.fintech.infrastructure.config;
 
 import com.mongodb.client.MongoClient;
 import com.mongodb.client.MongoCollection;
 import com.mongodb.client.MongoDatabase;
-import com.pragma.domain.model.Product;
+import com.fintech.domain.model.Product;
 import org.springframework.context.annotation.Bean;
 import org.springframework.context.annotation.Configuration;
 import org.springframework.data.mongodb.core.MongoTemplate;

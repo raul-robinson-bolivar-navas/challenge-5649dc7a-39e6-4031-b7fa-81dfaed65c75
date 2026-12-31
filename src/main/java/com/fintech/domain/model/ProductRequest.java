@@ -1,4 +1,4 @@
-package com.pragma.domain.model;
+package com.fintech.domain.model;
 
 import jakarta.validation.constraints.*;
 import lombok.AllArgsConstructor;

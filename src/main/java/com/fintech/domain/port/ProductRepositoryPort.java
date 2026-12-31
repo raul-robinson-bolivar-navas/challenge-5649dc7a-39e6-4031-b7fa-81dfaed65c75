@@ -1,6 +1,6 @@
-package com.pragma.domain.port;
+package com.fintech.domain.port;
 
-import com.pragma.domain.model.Product;
+import com.fintech.domain.model.Product;
 import org.springframework.data.domain.Page;
 import org.springframework.data.domain.Pageable;
 

@@ -193,7 +193,7 @@ INPUT
 Aquí está la cadena con los archivos:
 
 // === ARCHIVO: src/main/java/Application.java ===
-package com.pragma;
+package com.fintech;
 
 import com.mongodb.ReadConcern;
 import com.mongodb.WriteConcern;
@@ -207,10 +207,10 @@ import org.springframework.data.mongodb.core.convert.MappingMongoConverter;
 
 @SpringBootApplication
 @ComponentScan(basePackages = {
-    "com.pragma",
-    "com.pragma.com.pragma.domain",
-    "com.pragma.com.pragma.application",
-    "com.pragma.com.pragma.infrastructure"
+    "com.fintech",
+    "com.fintech.com.fintech.domain",
+    "com.fintech.com.fintech.application",
+    "com.fintech.com.fintech.infrastructure"
 })
 public class Application {
 
@@ -304,8 +304,8 @@ public class Application {
     </build>
 </project>
 
-// === ARCHIVO: src/main/java/com.pragma.domain/model/Product.java ===
-package com.pragma.domain.model;
+// === ARCHIVO: src/main/java/com.fintech.domain/model/Product.java ===
+package com.fintech.domain.model;
 
 import lombok.AllArgsConstructor;
 import lombok.Data;
@@ -334,8 +334,8 @@ public class Product {
     }
 }
 
-// === ARCHIVO: src/main/java/com.pragma.domain/model/ProductRequest.java ===
-package com.pragma.domain.model;
+// === ARCHIVO: src/main/java/com.fintech.domain/model/ProductRequest.java ===
+package com.fintech.domain.model;
 
 import jakarta.validation.constraints.*;
 import lombok.AllArgsConstructor;
@@ -369,12 +369,12 @@ public class ProductRequest {
     private String category;
 }
 
-// === ARCHIVO: src/main/java/com.pragma.domain/port/ProductRepositoryPort.java ===
-package com.pragma.domain.port;
+// === ARCHIVO: src/main/java/com.fintech.domain/port/ProductRepositoryPort.java ===
+package com.fintech.domain.port;
 
-import com.pragma.domain.model.Product;
-import org.springframework.data.com.pragma.domain.Page;
-import org.springframework.data.com.pragma.domain.Pageable;
+import com.fintech.domain.model.Product;
+import org.springframework.data.com.fintech.domain.Page;
+import org.springframework.data.com.fintech.domain.Pageable;
 
 import java.util.Optional;
 
@@ -387,8 +387,8 @@ public interface ProductRepositoryPort {
     Product update(Product product);
 }
 
-// === ARCHIVO: src/main/java/com.pragma.infrastructure/config/MongoClientFactory.java ===
-package com.pragma.infrastructure.config;
+// === ARCHIVO: src/main/java/com.fintech.infrastructure/config/MongoClientFactory.java ===
+package com.fintech.infrastructure.config;
 
 import com.mongodb.MongoClientSettings;
 import com.mongodb.client.MongoClient;
@@ -447,9 +447,9 @@ public class MongoClientFactory {
     }
 }
 
-// === ARCHIVO: src/main/java/com.pragma.infrastructure/adapter/ProductRepository.java ===
+// === ARCHIVO: src/main/java/com.fintech.infrastructure/adapter/ProductRepository.java ===
 // TODO(reto): archivo stubbeado; implementa los cuerpos.
-package com.pragma.infrastructure.adapter;
+package com.fintech.infrastructure.adapter;
 
 import com.mongodb.MongoException;
 import com.mongodb.WriteConcern;
@@ -458,14 +458,14 @@ import com.mongodb.client.MongoCollection;
 import com.mongodb.client.MongoCursor;
 import com.mongodb.client.result.DeleteResult;
 import com.mongodb.client.result.UpdateResult;
-import com.pragma.domain.model.Product;
-import com.pragma.domain.port.ProductRepositoryPort;
-import com.pragma.infrastructure.config.ConsistencyConfigurator;
+import com.fintech.domain.model.Product;
+import com.fintech.domain.port.ProductRepositoryPort;
+import com.fintech.infrastructure.config.ConsistencyConfigurator;
 import org.bson.Document;
 import org.bson.types.ObjectId;
-import org.springframework.data.com.pragma.domain.Page;
-import org.springframework.data.com.pragma.domain.PageImpl;
-import org.springframework.data.com.pragma.domain.Pageable;
+import org.springframework.data.com.fintech.domain.Page;
+import org.springframework.data.com.fintech.domain.PageImpl;
+import org.springframework.data.com.fintech.domain.Pageable;
 import org.springframework.stereotype.Repository;
 
 import java.math.BigDecimal;
@@ -546,13 +546,13 @@ public class ProductRepository implements ProductRepositoryPort {
     }
 }
 
-// === ARCHIVO: src/main/java/com.pragma.application/service/ProductService.java ===
+// === ARCHIVO: src/main/java/com.fintech.application/service/ProductService.java ===
 // TODO(reto): archivo stubbeado; implementa los cuerpos.
-package com.pragma.application.service;
+package com.fintech.application.service;
 
-import com.pragma.domain.model.Product;
-import com.pragma.domain.model.ProductRequest;
-import com.pragma.domain.port.ProductRepositoryPort;
+import com.fintech.domain.model.Product;
+import com.fintech.domain.model.ProductRequest;
+import com.fintech.domain.port.ProductRepositoryPort;
 import jakarta.validation.ConstraintViolation;
 import jakarta.validation.Validator;
 import org.springframework.stereotype.Service;
@@ -610,9 +610,9 @@ public class ProductService {
     }
 }
 
-// === ARCHIVO: src/main/java/com.pragma.infrastructure/config/ConsistencyConfigurator.java ===
+// === ARCHIVO: src/main/java/com.fintech.infrastructure/config/ConsistencyConfigurator.java ===
 // TODO(reto): archivo stubbeado; implementa los cuerpos.
-package com.pragma.infrastructure.config;
+package com.fintech.infrastructure.config;
 
 import com.mongodb.ReadConcern;
 import com.mongodb.WriteConcern;
@@ -638,8 +638,8 @@ public class ConsistencyConfigurator {
     }
 }
 
-// === ARCHIVO: src/main/java/com.pragma.infrastructure/config/MongoConfig.java ===
-package com.pragma.infrastructure.config;
+// === ARCHIVO: src/main/java/com.fintech.infrastructure/config/MongoConfig.java ===
+package com.fintech.infrastructure.config;
 
 import com.mongodb.client.MongoClient;
 import com.mongodb.client.MongoDatabase;
@@ -689,12 +689,12 @@ public class MongoConfig {
     }
 }
 
-// === ARCHIVO: src/main/java/com.pragma.infrastructure/adapter/ProductController.java ===
-package com.pragma.infrastructure.adapter;
+// === ARCHIVO: src/main/java/com.fintech.infrastructure/adapter/ProductController.java ===
+package com.fintech.infrastructure.adapter;
 
-import com.pragma.application.service.ProductService;
-import com.pragma.domain.model.Product;
-import com.pragma.domain.model.ProductRequest;
+import com.fintech.application.service.ProductService;
+import com.fintech.domain.model.Product;
+import com.fintech.domain.model.ProductRequest;
 import jakarta.validation.Valid;
 import org.springframework.http.HttpStatus;
 import org.springframework.http.ResponseEntity;
@@ -738,9 +738,9 @@ public class ProductController {
     }
 }
 
-// === ARCHIVO: src/main/resources/com.pragma.application.yml ===
+// === ARCHIVO: src/main/resources/com.fintech.application.yml ===
 spring:
-  com.pragma.application:
+  com.fintech.application:
     name: reto
   data:
     mongodb:
